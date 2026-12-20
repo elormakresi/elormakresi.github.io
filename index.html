@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jerry Elorm Akresi</title>
+<meta name="claude:search" content="A personal website for a computational biologist: a deep green hero with name, job search status, contact buttons and headline figures beside an illustrated schematic of a bacterial multi-enzyme complex. Below are research highlights, code projects, publications, collaborators, skills, experience, awards and a short outside-the-lab note. Academic portfolio, researcher homepage, online CV.">
+<meta name="description" content="Jerry Elorm Akresi — computational biologist and PhD candidate at the University of Nebraska–Lincoln. Microbial genomics, metagenomics, transcriptomics and protein structure prediction at scale. Seeking industry roles from Summer 2027.">
+<meta property="og:title" content="Jerry Elorm Akresi — Computational Biologist">
+<meta property="og:description" content="Microbial genomics, metagenomics and protein structure prediction at scale. Seeking industry roles in computational biology from Summer 2027.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c3d2e'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-weight='700' font-size='26' fill='%23f2b630'%3EJA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0c1510);--alt:light-dark(#f2f5f1,#121e17);--ink:light-dark(#14201a,#e6ede8);
+  --mute:light-dark(#4d5b53,#a3b3a9);--line:light-dark(#d9e2db,#24362b);--green:light-dark(#1c4d36,#7fc8a0);
+  --hero:#173a2b;--hero2:#1f4a37;--gold:#f2b630;--cream:#f4efe0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);color:var(--ink);margin-bottom:8px}
+h3{font-size:19px;margin-bottom:6px}
+a{color:var(--green)}
+p{margin:0 0 12px}
+img{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.alt{background:var(--alt)}
+.lead{color:var(--mute);max-width:68ch;margin-bottom:28px}
+
+/* nav */
+nav{background:var(--hero);color:var(--cream);padding-inline:max(5vw,16px);border-bottom:1px solid #2a5a43}
+nav .wrap{display:flex;gap:20px;align-items:center;min-height:56px}
+nav .me{flex:none;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;color:var(--cream);text-decoration:none;white-space:nowrap}
+@media(max-width:600px){nav .me{display:none}nav .links{margin-left:0}}
+nav .links{display:flex;gap:18px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav .links a{flex:none;color:#cfe0d5;text-decoration:none;font-size:15px;white-space:nowrap;padding-block:16px}
+nav .links a:hover{color:var(--gold)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 85% 40%,var(--hero2),var(--hero) 60%);color:var(--cream);padding-block:clamp(28px,4vw,56px) clamp(32px,4vw,60px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.id{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.photo{width:92px;height:92px;flex:none;border-radius:50%;background:#24543e;border:3px solid var(--gold);display:grid;place-items:center;overflow:hidden;font:800 30px "Plus Jakarta Sans",sans-serif;color:var(--gold)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero h1{font-size:clamp(34px,4.6vw,52px);color:#fff;line-height:1.05}
+.role{font-size:18px;color:#d6e4da;margin-top:6px}
+.seek{background:rgba(242,182,48,.12);border:1px solid rgba(242,182,48,.55);border-radius:12px;padding:12px 16px;margin:4px 0 16px;color:#fff}
+.seek strong{color:var(--gold)}
+.seek span{display:block;color:#d6e4da;font-size:15px}
+.pitch{color:#e7efe9;max-width:60ch;font-size:17px}
+.loc{color:#bcd2c4;font-size:15px;margin-bottom:18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid #3f6e57;color:var(--cream);background:rgba(255,255,255,.04);cursor:pointer;font-family:inherit}
+.btn:hover{border-color:var(--gold);color:#fff}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:#1b2a20}
+.btn.primary:hover{filter:brightness(1.05);color:#1b2a20}
+.btn svg{width:18px;height:18px;flex:none}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-top:1px solid #2f5e47;padding-top:18px}
+@media(max-width:560px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.figs b{display:block;font:800 clamp(24px,2.6vw,32px)/1.05 "Plus Jakarta Sans",sans-serif;color:var(--gold)}
+.figs span{font-size:13.5px;color:#cfe0d5;line-height:1.35;display:block;margin-top:4px}
+.art{position:relative}
+.art svg{width:100%;height:auto;display:block}
+.art figcaption{font-size:13.5px;color:#bcd2c4;margin-top:6px}
+.stack-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.chip{font-size:13px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid #3a6a52;color:#e7efe9}
+
+/* research */
+.feature{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,40px);align-items:start;margin-bottom:36px}
+@media(max-width:880px){.feature{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:light-dark(#e3efe6,#1b3326);color:var(--green);margin-bottom:10px}
+.tag.prog{background:light-dark(#fdf1d4,#3a2f12);color:light-dark(#7a5806,#f2cf7a)}
+.steps{list-style:none;margin:0;padding:0;border-left:3px solid var(--green)}
+.steps li{position:relative;padding:0 0 16px 22px}
+.steps li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--green)}
+.steps b{display:block}
+.steps span{color:var(--mute);font-size:15px}
+.links-row{display:flex;flex-wrap:wrap;gap:16px;margin-top:6px;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.alt .card{background:var(--bg)}
+.card p{color:var(--mute);font-size:15.5px}
+
+/* projects roadmap */
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:20px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+@media(max-width:760px){.road{grid-template-columns:minmax(0,1fr)}}
+.road div{padding:16px;border-right:1px solid var(--line);background:var(--bg)}
+.road div:last-child{border-right:0}
+@media(max-width:760px){.road div{border-right:0;border-bottom:1px solid var(--line)}.road div:last-child{border-bottom:0}}
+.road .now{background:light-dark(#e3efe6,#16291f)}
+.road small{display:block;font-weight:600;color:var(--green);font-size:13px}
+.road p{font-size:15px;color:var(--mute);margin:4px 0 0}
+.mlres{display:grid;gap:8px;margin:12px 0}
+.bar{display:grid;grid-template-columns:11em minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:14px}
+.bar i{display:block;height:12px;border-radius:6px;background:var(--green)}
+.bar i.base{background:light-dark(#b9c6bd,#3b5145)}
+.bar em{font-style:normal;font-weight:600;text-align:right}
+
+/* pubs */
+ol.pubs{margin:0;padding-left:22px}
+ol.pubs li{margin-bottom:16px;padding-left:4px}
+ol.pubs .t{font-weight:600}
+ol.pubs .me{font-weight:700;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:3px}
+ol.pubs .v{color:var(--mute)}
+
+/* collaborators */
+.collab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.collab .card h3 a{color:var(--ink);text-decoration-color:var(--green);text-underline-offset:3px}
+.collab .inst{color:var(--green);font-weight:600;font-size:14.5px;margin-bottom:8px}
+.collab ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.collab li{margin-bottom:6px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.skills h3{font-size:16px;color:var(--green)}
+.skills p{font-size:15px;color:var(--ink);margin:0}
+
+/* timeline lists */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tl li:last-child{border-bottom:0}
+.tl time{color:var(--green);font-weight:600;font-size:14.5px}
+.tl b{display:block}
+.tl span{color:var(--mute);font-size:15px}
+@media(max-width:420px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* outside */
+.outside{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.outside div{border-top:3px solid var(--green);padding-top:10px}
+.outside b{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:17px;margin-bottom:4px}
+.outside span{color:var(--mute);font-size:15px}
+
+/* contact */
+.contact{background:var(--hero);color:var(--cream)}
+.contact h2{color:#fff}
+.contact .lead{color:#cfe0d5}
+.mail{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.mail a{color:#fff;font-weight:600;font-size:17px}
+.copy{min-height:36px;padding:0 12px;border-radius:8px;border:1px solid #3f6e57;background:transparent;color:var(--cream);font:600 14px Inter,sans-serif;cursor:pointer}
+.copy:hover{border-color:var(--gold)}
+footer{background:#10291e;color:#9fb8a9;font-size:14px;padding:18px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer a{color:#cfe0d5}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a class="me" href="#top">Jerry Elorm Akresi</a>
+    <div class="links">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#collaborators">Collaborators</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <div class="id">
+        <!-- To add your photo: save it as headshot.jpg next to this file. Until then the JA monogram shows. -->
+        <div class="photo" aria-hidden="true"><img src="headshot.jpg" alt="" onerror="this.remove()">JA</div>
+        <div>
+          <h1>Jerry Elorm Akresi</h1>
+          <div class="role">Computational biologist · PhD candidate, University of Nebraska–Lincoln</div>
+        </div>
+      </div>
+      <div class="seek"><strong>Seeking industry roles</strong> in computational biology and bioinformatics, starting Summer 2027.
+        <span>Also open to postdoctoral and internship opportunities.</span></div>
+      <p class="pitch">I build large-scale genomics, metagenomics, transcriptomics and protein-structure pipelines on HPC. My first-author discovery of a new gut-microbial enzyme system was predicted computationally and then confirmed in the lab.</p>
+      <div class="loc">Lincoln, Nebraska · open to relocation</div>
+      <div class="btns">
+        <a class="btn primary" href="resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>Resume (PDF)</a>
+        <a class="btn" href="cv.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>Full CV (PDF)</a>
+        <a class="btn" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/jerry-elorm-akresi-438030b9/">LinkedIn</a>
+        <a class="btn" href="https://github.com/elormakresi">GitHub</a>
+        <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=cFCk9eYAAAAJ">Google Scholar</a>
+      </div>
+      <div class="figs">
+        <div><b>1M+</b><span>genomes screened to find the mucinolysome</span></div>
+        <div><b>2,897</b><span>metagenomes mapped to measure prevalence</span></div>
+        <div><b>1st</b><span>author of a <i>Gut Microbes</i> paper, 2026</span></div>
+        <div><b>4</b><span>papers and preprints, 2 in <i>Nucleic Acids Research</i></span></div>
+      </div>
+      <div class="stack-row" aria-label="Core tools">
+        <span class="chip">Python</span><span class="chip">R</span><span class="chip">Bash</span><span class="chip">Linux · HPC (SLURM)</span><span class="chip">AlphaFold3</span><span class="chip">DESeq2</span><span class="chip">scikit-learn</span><span class="chip">Git</span>
+      </div>
+    </div>
+
+    <figure class="art" style="margin:0">
+      <svg viewBox="0 0 560 520" role="img" aria-labelledby="artT">
+        <title id="artT">Schematic of a mucinolysome: enzymes docked on a scaffold protein on a bacterial cell surface, reaching up to the sugar chains of mucin</title>
+        <defs>
+          <linearGradient id="cell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6b4f"/><stop offset=".55" stop-color="#1d4636"/><stop offset="1" stop-color="#1d4636" stop-opacity="0"/></linearGradient>
+          <linearGradient id="ez1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9fe0c0"/><stop offset="1" stop-color="#4fa883"/></linearGradient>
+          <linearGradient id="ez2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd879"/><stop offset="1" stop-color="#d9962a"/></linearGradient>
+          <linearGradient id="ez3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7efd9"/><stop offset="1" stop-color="#c9bc98"/></linearGradient>
+          <linearGradient id="coh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f3ec"/><stop offset="1" stop-color="#9dbcab"/></linearGradient>
+          <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3d7a5d" stop-opacity=".55"/><stop offset="1" stop-color="#3d7a5d" stop-opacity="0"/></radialGradient>
+          <g id="gs"><rect x="-6" y="-6" width="12" height="12" fill="#f5d33d" stroke="#14201a" stroke-width="1"/></g>
+          <g id="gc"><circle r="6.5" fill="#f5d33d" stroke="#14201a" stroke-width="1"/></g>
+          <g id="bs"><rect x="-6" y="-6" width="12" height="12" fill="#3f8ee0" stroke="#14201a" stroke-width="1"/></g>
+          <g id="ft"><path d="M0-7 7 6H-7Z" fill="#e2453c" stroke="#14201a" stroke-width="1"/></g>
+          <g id="sd"><path d="M0-8 8 0 0 8-8 0Z" fill="#9b59c9" stroke="#14201a" stroke-width="1"/></g>
+        </defs>
+        <ellipse cx="300" cy="300" rx="260" ry="220" fill="url(#glow)"/>
+
+        <!-- mucin backbone with O-glycans (SNFG symbols) -->
+        <path d="M10 96 C120 70 200 120 300 96 S470 70 552 104" fill="none" stroke="#efe7cf" stroke-width="7" stroke-linecap="round"/>
+        <g id="glycans"></g>
+
+        <!-- released sugars -->
+        <use href="#gc" x="218" y="262" opacity=".9"/><use href="#sd" x="356" y="250" opacity=".9"/><use href="#ft" x="292" y="276" opacity=".9"/>
+
+        <!-- cell surface -->
+        <path d="M-20 540 C120 420 420 410 580 470 L580 540 Z" fill="url(#cell)"/>
+        <path d="M-20 540 C120 420 420 410 580 470" fill="none" stroke="#7fc8a0" stroke-width="3" opacity=".8"/>
+        <path d="M-20 540 C120 426 420 418 580 478" fill="none" stroke="#0f281e" stroke-width="6" opacity=".35"/>
+
+        <!-- scaffoldin -->
+        <path d="M104 470 C150 420 220 384 300 372 S430 366 480 380" fill="none" stroke="#cfe3d7" stroke-width="5" stroke-linecap="round"/>
+        <g id="scaf"></g>
+
+        <!-- labels -->
+        <g font-family="Inter, sans-serif" font-size="14" fill="#f4efe0">
+          <text x="396" y="36">Mucin glycans</text>
+          <path d="M440 42 L430 74" stroke="#f4efe0" stroke-width="1.2"/>
+          <text x="18" y="236">CAZymes</text>
+          <text x="18" y="253" fill="#bcd2c4" font-size="12.5">with dockerin modules</text>
+          <path d="M92 246 L128 300" stroke="#f4efe0" stroke-width="1.2"/>
+          <text x="352" y="430">Scaffoldin with</text>
+          <text x="352" y="447">cohesin modules</text>
+          <path d="M392 416 L392 388" stroke="#f4efe0" stroke-width="1.2"/>
+          <text x="196" y="506" fill="#cfe3d7">Bacterial cell surface</text>
+        </g>
+      </svg>
+      <figcaption>Schematic of a mucinolysome, the extracellular multi-enzyme complex described in our <i>Gut Microbes</i> paper (2026).</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="band" id="about">
+  <div class="wrap two">
+    <div>
+      <h2>About</h2>
+      <p>I am a computational biologist and PhD candidate in Complex Biosystems (Systems Analysis) at the University of Nebraska–Lincoln, working in <a href="https://pro.unl.edu/home/">Dr. Yanbin Yin's lab</a>. I study how gut bacteria break down mucin, the protective sugar-coated barrier of the gut, and which enzymes and organisms are responsible.</p>
+      <p>My training runs from biochemistry (BSc, University of Cape Coast, Ghana) to bioinformatics (MS, Food Science and Technology, UNL), so I can take a question from large-scale genome mining through to the biological interpretation and the experiment that tests it.</p>
+      <p>I am a trainee of the Nebraska Food for Health Center and a member of its Trainee Council.</p>
+    </div>
+    <div>
+      <h2>What I bring</h2>
+      <ul class="tl">
+        <li><time>Scale</time><div><b>Pipelines over millions of records</b><span>Genome mining, read mapping and structure prediction run as SLURM job arrays in containers on HPC.</span></div></li>
+        <li><time>Rigor</time><div><b>Methods chosen on evidence</b><span>Benchmarks against known cases with decision criteria fixed in advance; detection thresholds validated on a complete reference genome.</span></div></li>
+        <li><time>Range</time><div><b>From sequence to structure to statistics</b><span>Metagenomics, comparative genomics, RNA-seq, phylogenetics, AlphaFold3 and machine learning.</span></div></li>
+        <li><time>Teamwork</time><div><b>Collaborations across four institutions</b><span>Work with experimental labs in the US and Israel; I have trained other PhD students in my workflows.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="lead">Finding the bacterial enzymes that degrade the gut's mucus barrier, and the bacteria that carry them.</p>
+
+    <div class="feature">
+      <div>
+        <span class="tag">Published · first author</span>
+        <h3>Discovery of the mucinolysome in <i>Limousia</i> bacteria</h3>
+        <p>We identified mucinolysomes: extracellular multi-enzyme complexes that specialise in breaking down mucin glycans. I predicted them computationally across 63 metagenome-assembled genomes and two isolate genomes of a newly defined genus, <i>Limousia</i>, including seven genomes from human samples in six countries. A single complex can assemble up to 24 carbohydrate-active enzymes.</p>
+        <p>The prediction held up at the bench: a cultured strain, ET540, grew on mucin as its sole carbon source and switched on most mucinolysome genes. Mucinolysome-encoding <i>Limousia</i> are rare, but more abundant and prevalent in farm animals than in humans.</p>
+        <div class="links-row">
+          <a href="https://doi.org/10.1080/19490976.2026.2645267">Read the paper</a>
+          <a href="https://github.com/elormakresi/Mucinolysome-in-gut-microbiomes-of-farm-animals-and-humans">Code on GitHub</a>
+        </div>
+      </div>
+      <ol class="steps" aria-label="How the study worked">
+        <li><b>Screen</b><span>Profile-HMM searches for cohesin and dockerin modules across more than a million genomes, with CAZyme annotation by dbCAN3.</span></li>
+        <li><b>Model</b><span>AlphaFold3 predictions of cohesin–dockerin interactions, benchmarked on experimentally confirmed pairs first, to model how the complex assembles.</span></li>
+        <li><b>Validate</b><span>RNA-seq differential expression (DESeq2) on data from the Auchtung lab, which I analysed, showing the genes switch on during growth on mucin.</span></li>
+        <li><b>Measure</b><span>Prevalence across 2,897 metagenomes with Bowtie2, CoverM and inStrain, using detection thresholds stricter than published standards to avoid false positives for a rare organism.</span></li>
+      </ol>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag prog">In progress</span>
+        <h3>Mucin utilization across diverse human gut microbiomes</h3>
+        <p>Building a reference resource and an analysis workflow for identifying mucin-degrading enzymes and bacteria across human gut microbiomes, combining large-scale genome mining with protein structure prediction on HPC. Details will follow publication.</p>
+      </div>
+      <div class="card">
+        <span class="tag prog">In progress</span>
+        <h3>Bacterial genomes shared between farm animals and humans</h3>
+        <p>I built the identification pipeline for tracking bacterial genomes that persist in the human gut after transmission from domesticated animals, presented at the Complex Biosystems Seminar Series (2026).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Published · co-author</span>
+        <h3>Community CAZyme resources (dbCAN)</h3>
+        <p>Contributor to the dbCAN family of carbohydrate-active enzyme resources: dbCAN-seq (<i>Nucleic Acids Research</i>, 2023) and dbCAN-HGM (<i>Nucleic Acids Research</i>, 2026), which catalogues 121,883 CAZyme gene clusters across 6,031 gut bacterial genomes from diverse human populations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">Alongside my PhD I am building an applied AI-for-biology portfolio on public data, one project per skill.</p>
+    <div class="feature" style="margin-bottom:0">
+      <div>
+        <span class="tag prog">In progress</span>
+        <h3>Breast cancer subtype classification (TCGA)</h3>
+        <p>Predicting PAM50 subtypes of 821 breast tumours from RNA-seq with classical machine learning, built as leakage-safe scikit-learn pipelines with stratified and nested cross-validation.</p>
+        <p>An L1 model kept 321 of about 20,000 genes and still recovered 24 of the 50 PAM50 genes, against fewer than one expected by chance. A deliberate leakage test showed that selecting genes before splitting doubles macro-F1 on shuffled labels, so all feature selection runs inside the training folds.</p>
+        <div class="links-row"><a href="https://github.com/elormakresi/brca-subtype-classification">Code and full results on GitHub</a></div>
+      </div>
+      <div>
+        <div class="mlres" aria-label="Held-out test macro-F1 by model">
+          <div class="bar"><span>Majority class</span><i class="base" style="width:17%"></i><em>0.170</em></div>
+          <div class="bar"><span>Logistic, 500 genes</span><i style="width:86.9%"></i><em>0.869</em></div>
+          <div class="bar"><span>L2 logistic, all genes</span><i style="width:90.6%"></i><em>0.906</em></div>
+          <div class="bar"><span>XGBoost, 2,000 genes</span><i style="width:91%"></i><em>0.910</em></div>
+        </div>
+        <p style="font-size:14px;color:var(--mute)">Macro-F1 on the held-out test set (165 tumours). In cross-validation the top models were statistically tied.</p>
+      </div>
+    </div>
+    <div class="road" aria-label="Project roadmap">
+      <div class="now"><small>In progress</small><b>Classical ML</b><p>Breast cancer subtyping and survival (TCGA)</p></div>
+      <div><small>Planned</small><b>Deep learning</b><p>DNA, protein, molecular and single-cell models</p></div>
+      <div><small>Planned</small><b>LLM applications</b><p>A literature and database assistant</p></div>
+      <div><small>Planned</small><b>MLOps</b><p>A productionized classifier</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p class="lead">Full list on <a href="https://scholar.google.com/citations?hl=en&amp;user=cFCk9eYAAAAJ">Google Scholar</a>.</p>
+    <ol class="pubs">
+      <li><span class="me">Akresi JE</span>, Do TVT, Cui Z, Shanmugam NRS, Moraïs S, Mizrahi I, Bayer EA, Auchtung JM, Yin Y (2026). <span class="t"><i>Limousia</i> bacteria encode mucinolysome for mucin utilization in animal gut microbiomes.</span> <span class="v"><i>Gut Microbes</i>.</span> <a href="https://doi.org/10.1080/19490976.2026.2645267">DOI</a> · <a href="https://github.com/elormakresi/Mucinolysome-in-gut-microbiomes-of-farm-animals-and-humans">Code</a></li>
+      <li>Yan Y, Patel RSKR, Shanmugam NRS, <span class="me">Akresi J</span>, Yin Y (2026). <span class="t">dbCAN-HGM: CAZyme gene clusters in gut microbiomes of diverse human populations.</span> <span class="v"><i>Nucleic Acids Research</i>.</span> <a href="https://doi.org/10.1093/nar/gkaf1185">DOI</a></li>
+      <li>Zheng J, Huang L, Yi H, Yan Y, Zhang X, <span class="me">Akresi J</span>, Yin Y (2024). <span class="t">Carbohydrate-active enzyme annotation in microbiomes using dbCAN.</span> <span class="v"><i>bioRxiv</i> (preprint).</span> <a href="https://doi.org/10.1101/2024.01.10.575125">DOI</a></li>
+      <li>Zheng J, Hu B, Zhang X, Ge Q, Yan Y, <span class="me">Akresi J</span>, Piyush V, Huang L, Yin Y (2023). <span class="t">dbCAN-seq update: CAZyme gene clusters and substrates in microbiomes.</span> <span class="v"><i>Nucleic Acids Research</i>.</span> <a href="https://doi.org/10.1093/nar/gkac1068">DOI</a></li>
+    </ol>
+    <p style="margin-top:18px"><b>Thesis.</b> <span class="me" style="font-weight:600">Akresi J</span> (2023). Cellulosome-forming modules in gut microbiome and virome. MS thesis, University of Nebraska–Lincoln. <a href="https://digitalcommons.unl.edu/foodscidiss/150">Read</a></p>
+  </div>
+</section>
+
+<section class="band" id="collaborators">
+  <div class="wrap">
+    <h2>Collaborators</h2>
+    <p class="lead">Who I work with, and what I contribute.</p>
+    <div class="collab">
+      <div class="card">
+        <h3><a href="https://foodscience.unl.edu/person/dr-yanbin-yin/">Dr. Yanbin Yin</a></h3>
+        <div class="inst">University of Nebraska–Lincoln · <a href="https://pro.unl.edu/home/">Yin Lab</a></div>
+        <ul><li>My PhD and MS advisor. I lead the mucinolysome and mucin-utilization projects in his lab and contribute to its dbCAN resources.</li></ul>
+      </div>
+      <div class="card">
+        <h3><a href="https://mmod.unl.edu/person/jennifer-auchtung/">Dr. Jennifer Auchtung</a></h3>
+        <div class="inst">University of Nebraska–Lincoln</div>
+        <ul>
+          <li>Mucinolysome validation: her lab ran the growth and RNA-seq experiments; I analysed the RNA-seq data.</li>
+          <li>Led the bioinformatic analysis of <i>Clostridium perfringens</i> genomes to identify candidate mucin-binding adherence factors.</li>
+          <li>Read mapping against inflammatory bowel disease datasets, and PCR primer design for screening human intestinal biopsies.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><a href="https://mcb.illinois.edu/directory/profile/icann">Prof. Isaac Cann</a></h3>
+        <div class="inst">University of Illinois Urbana-Champaign</div>
+        <ul><li>Fiber-sensing proteins in gut bacteria: I assembled the genome dataset and built the phylogeny that guided which candidates his lab tested experimentally. Manuscript in preparation.</li></ul>
+      </div>
+      <div class="card">
+        <h3><a href="https://www.weizmann.ac.il/Biomolecular_Sciences/Bayer/">Prof. Edward A. Bayer</a></h3>
+        <div class="inst">Weizmann Institute of Science</div>
+        <ul><li>Co-author on the <i>Limousia</i> study, contributing cellulosome expertise to interpreting the mucinolysome.</li></ul>
+      </div>
+      <div class="card">
+        <h3><a href="https://cris.bgu.ac.il/en/persons/sarah-morais/">Dr. Sarah Moraïs</a> and <a href="https://in.bgu.ac.il/en/natural_science/LifeSciences/Pages/staff/Itzhak_Mizrahi.aspx">Prof. Itzhak Mizrahi</a></h3>
+        <div class="inst">Ben-Gurion University of the Negev</div>
+        <ul><li>Co-authors on the <i>Limousia</i> study.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="skills">
+  <div class="wrap">
+    <h2>Skills and tools</h2>
+    <p class="lead">Tools I have used in published or ongoing work.</p>
+    <div class="skills">
+      <div><h3>Programming</h3><p>Python, R, Bash</p></div>
+      <div><h3>Computing</h3><p>Linux/Unix, HPC with SLURM (job arrays), Apptainer containers, Git/GitHub, RStudio</p></div>
+      <div><h3>Genomics and metagenomics</h3><p>Bowtie2, BWA, minimap2, SAMtools, BBTools, CoverM, inStrain, Kraken2, GTDB-Tk, CheckM2, FastANI, Panaroo, SeqKit</p></div>
+      <div><h3>Annotation and search</h3><p>dbCAN3, HMMER/pyHMMER, DIAMOND, MMseqs2, BLAST, InterProScan, Pfam</p></div>
+      <div><h3>Transcriptomics</h3><p>Trimmomatic, HISAT2, featureCounts (Subread), DESeq2, clusterProfiler</p></div>
+      <div><h3>Phylogenetics</h3><p>MAFFT, Clustal W, IQ-TREE, RAxML, FastTree, iTOL</p></div>
+      <div><h3>Protein structure</h3><p>AlphaFold3, ESMFold, Foldseek, FoldDock</p></div>
+      <div><h3>Machine learning</h3><p>scikit-learn, XGBoost; cross-validation, regularization, leakage-safe pipelines</p></div>
+      <div><h3>Assay design</h3><p>PCR primer design with EMBOSS and in silico PCR</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <div class="wrap two">
+    <div>
+      <h2>Experience</h2>
+      <ul class="tl">
+        <li><time>2021 – now</time><div><b>Graduate Research Assistant</b><span>Yin Lab, Food Science and Technology, University of Nebraska–Lincoln</span></div></li>
+        <li><time>2021 – now</time><div><b>Trainee</b><span>Nebraska Food for Health Center, University of Nebraska–Lincoln</span></div></li>
+        <li><time>2019 – 2021</time><div><b>Procurement Officer</b><span>Food and Drugs Authority, Ghana: tenders, contracts and supplier negotiation for laboratory chemicals and equipment</span></div></li>
+        <li><time>2018</time><div><b>Laboratory Services Intern</b><span>Nyakoa Clinic, Ghana: clinical sample testing</span></div></li>
+      </ul>
+      <h2 style="margin-top:32px">Education</h2>
+      <ul class="tl">
+        <li><time>2023 – 2027</time><div><b>PhD, Complex Biosystems (Systems Analysis)</b><span>University of Nebraska–Lincoln · expected Summer 2027 · GPA 4.0</span></div></li>
+        <li><time>2021 – 2023</time><div><b>MS, Food Science and Technology (Bioinformatics)</b><span>University of Nebraska–Lincoln · GPA 3.955</span></div></li>
+        <li><time>2015 – 2019</time><div><b>BSc, Biochemistry</b><span>University of Cape Coast, Ghana</span></div></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Awards</h2>
+      <ul class="tl">
+        <li><time>2026</time><div><b>Widaman Distinguished Graduate Fellowship</b><span>University of Nebraska–Lincoln</span></div></li>
+        <li><time>2025</time><div><b>First place, AgTech Hackathon</b><span>University of Nebraska–Lincoln, with Bayer Crop Science: crop yield and input costs</span></div></li>
+        <li><time>2023</time><div><b>Graduate Student Travel Award</b><span>University of Nebraska Foundation</span></div></li>
+      </ul>
+      <h2 style="margin-top:32px">Talks and service</h2>
+      <ul class="tl">
+        <li><time>2026</time><div><b>Member, Trainee Council</b><span>Nebraska Food for Health Center (since November 2026)</span></div></li>
+        <li><time>2026</time><div><b>Oral presentations</b><span>Complex Biosystems Seminar Series; Nebraska Food for Health Seminar Series</span></div></li>
+        <li><time>2026</time><div><b>Judge and organizer</b><span>UNL Undergraduate Summer Research Program Symposium (judge); Food Science and Technology Symposium planning committee</span></div></li>
+        <li><time>2025</time><div><b>Poster</b><span>Gordon Research Conference on Carbohydrate-Active Enzymes for Glycan Conversions, Andover, NH</span></div></li>
+        <li><time>Ongoing</time><div><b>Mentoring</b><span>Mentored an undergraduate with no bioinformatics background who now applies these methods in her own PhD research</span></div></li>
+      </ul>
+      <p style="margin-top:10px;font-size:14.5px;color:var(--mute)">All talks and posters are listed in the <a href="cv.pdf">full CV</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="outside">
+  <div class="wrap">
+    <h2>Outside the lab</h2>
+    <p class="lead">A few things about me beyond the research.</p>
+    <div class="outside">
+      <div><b>On the court and pitch</b><span>I play soccer and basketball.</span></div>
+      <div><b>In the stands</b><span>Green Bay Packers, Boston Celtics and Chelsea.</span></div>
+      <div><b>On the page</b><span>A DC fan, Batman above all, though I watch the Marvel films too.</span></div>
+      <div><b>On the couch</b><span>Sitcoms, and movies of almost every kind.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2>Get in touch</h2>
+      <p class="lead">Recruiters and collaborators are welcome to reach out by email or LinkedIn.</p>
+      <div id="mails">
+        <noscript><p>elorm.akresi [at] yahoo.com<br>jakresi2 [at] huskers.unl.edu</p></noscript>
+      </div>
+      <p id="copied" role="status" style="color:var(--gold);min-height:1.5em;font-size:14px"></p>
+    </div>
+    <div>
+      <div class="btns">
+        <a class="btn primary" href="resume.pdf">Resume (PDF)</a>
+        <a class="btn" href="cv.pdf">Full CV (PDF)</a>
+        <a class="btn" href="https://www.linkedin.com/in/jerry-elorm-akresi-438030b9/">LinkedIn</a>
+        <a class="btn" href="https://github.com/elormakresi">GitHub</a>
+        <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=cFCk9eYAAAAJ">Google Scholar</a>
+        <a class="btn" href="https://pro.unl.edu/home/">Yin Lab</a>
+      </div>
+      <p style="color:#cfe0d5">Lincoln, Nebraska · open to relocation</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© <span id="yr">2026</span> Jerry Elorm Akresi</span><a href="#top">Back to top</a></div>
+</footer>
+
+<script>
+{
+  // Glycans: GalNAc (yellow square) on the backbone, then Gal, GlcNAc, Fuc or Neu5Ac
+  const g=document.getElementById('glycans');
+  const ys=x=>96+Math.sin((x-10)/542*Math.PI*2.1)*-10;
+  const kinds=[['gc','bs','sd'],['gc','ft'],['bs','gc','ft'],['gc','sd'],['bs','gc'],['gc','bs','ft'],['gc','sd'],['bs','ft']];
+  let out='';
+  for(let i=0;i<12;i++){
+    const x=34+i*44, y=ys(x)+8, k=kinds[i%kinds.length];
+    out+=`<line x1="${x}" y1="${y-6}" x2="${x}" y2="${y+18*k.length+8}" stroke="#efe7cf" stroke-width="2"/>`;
+    out+=`<use href="#gs" x="${x}" y="${y+10}"/>`;
+    k.forEach((s,j)=>{const dx=(j===k.length-1&&k.length>2)?(i%2?10:-10):0;out+=`<use href="#${s}" x="${x+dx}" y="${y+28+j*18}"/>`});
+  }
+  g.innerHTML=out;
+
+  // Scaffoldin with cohesins and docked enzymes
+  const pts=[[148,432],[204,398],[262,378],[320,370],[378,368],[436,374]];
+  const fills=['url(#ez1)','url(#ez2)','url(#ez3)','url(#ez1)','url(#ez2)','url(#ez3)'];
+  const sz=[[30,24],[26,30],[34,22],[28,28],[32,24],[24,28]];
+  let s='';
+  pts.forEach(([x,y],i)=>{
+    const [rx,ry]=sz[i], ey=y-62;
+    s+=`<ellipse cx="${x+4}" cy="${ey+ry+6}" rx="${rx*.8}" ry="5" fill="#0d2219" opacity=".35"/>`;
+    s+=`<rect x="${x-5}" y="${ey+ry-6}" width="10" height="${62-ry-4}" rx="3" fill="#cfe3d7" stroke="#14201a" stroke-width="1"/>`;
+    s+=`<ellipse cx="${x}" cy="${ey}" rx="${rx}" ry="${ry}" fill="${fills[i]}" stroke="#14201a" stroke-width="1.2"/>`;
+    s+=`<ellipse cx="${x-rx*.35}" cy="${ey-ry*.4}" rx="${rx*.35}" ry="${ry*.22}" fill="#fff" opacity=".35"/>`;
+    s+=`<rect x="${x-17}" y="${y-13}" width="34" height="26" rx="9" fill="url(#coh)" stroke="#14201a" stroke-width="1.2"/>`;
+  });
+  s+=`<rect x="92" y="460" width="24" height="18" rx="5" fill="#cfe3d7" stroke="#14201a" stroke-width="1.2"/>`;
+  document.getElementById('scaf').innerHTML=s;
+
+  // Emails, assembled here so simple scrapers do not read them from the page text
+  const mails=[['elorm.akresi','yahoo.com'],['jakresi2','huskers.unl.edu']];
+  const box=document.getElementById('mails'), msg=document.getElementById('copied');
+  mails.forEach(([u,d],i)=>{
+    const a=u+'@'+d, row=document.createElement('div'); row.className='mail';
+    const link=document.createElement('a'); link.href='mailto:'+a; link.textContent=a;
+    const b=document.createElement('button'); b.className='copy'; b.type='button'; b.id='copy'+i; b.textContent='Copy';
+    b.addEventListener('click',()=>{navigator.clipboard?.writeText(a).then(()=>{msg.textContent='Copied '+a},()=>{msg.textContent='Select the address to copy it'})});
+    row.append(link,b); box.append(row);
+  });
+  document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
