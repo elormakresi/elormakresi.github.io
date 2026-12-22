@@ -153,6 +153,71 @@ ol.pubs .v{color:var(--mute)}
 footer{background:#10291e;color:#9fb8a9;font-size:14px;padding:18px max(5vw,16px)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 footer a{color:#cfe0d5}
+
+/* mechanism animation */
+.mech{background:radial-gradient(110% 80% at 20% 30%,var(--hero2),var(--hero) 65%);color:var(--cream)}
+.mech h2{color:#fff}
+.mech .lead{color:#cfe0d5}
+.mech-fig{margin:0}
+.mech-stage{position:relative;border:1px solid #2f5e47;border-radius:16px;background:linear-gradient(#173a2b,#123124);overflow:hidden}
+.mech-stage svg{display:block;width:100%;height:auto}
+#mech .lbl{font:600 15px Inter,sans-serif;fill:#f4efe0}
+#mech .lbl.s{font-weight:500;font-size:13px;fill:#bcd2c4}
+@media(max-width:640px){#mech .lbl{display:none}}
+#mech .anc,#mech .sca,#mech .enz,#mech .mucin,#mech .fade{opacity:0}
+#mech .sug{transform-box:fill-box;transform-origin:center}
+.mech-ui{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:start;margin-top:16px}
+@media(max-width:700px){.mech-ui{grid-template-columns:minmax(0,1fr)}}
+.mech-cap{min-height:5.6em}
+.mech-cap b{display:block;font:800 20px "Plus Jakarta Sans",sans-serif;color:var(--gold);margin-bottom:4px}
+.mech-cap p{color:#e7efe9;margin:0;max-width:70ch}
+.mech-ctl{display:flex;gap:8px}
+.mech-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+@media(max-width:700px){.mech-steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mech-steps button{width:100%;min-height:44px;border-radius:10px;border:1px solid #3f6e57;background:rgba(255,255,255,.04);color:#cfe0d5;font:600 14px Inter,sans-serif;cursor:pointer;text-align:left;padding:6px 10px;position:relative;overflow:hidden}
+.mech-steps button span{display:block;font-size:12px;color:#9fbcab;font-weight:500}
+.mech-steps button[aria-current=step]{border-color:var(--gold);color:#fff;background:rgba(242,182,48,.12)}
+.mech-steps button.done{color:#fff}
+.mech-steps button i{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--gold)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px;padding-top:14px;border-top:1px solid #2f5e47;font-size:14px;color:#cfe0d5}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend svg{width:18px;height:18px;flex:none}
+.mech figcaption{font-size:13.5px;color:#9fbcab;margin-top:12px;max-width:90ch}
+.mech figcaption a{color:#cfe0d5}
+
+/* starting XI */
+.xi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;margin-bottom:28px}
+@media(max-width:860px){.xi{grid-template-columns:minmax(0,1fr)}}
+.pitch{position:relative;aspect-ratio:4/5;max-width:520px;width:100%;border-radius:16px;overflow:hidden;
+  background:repeating-linear-gradient(180deg,#2e7a4c 0 10%,#2a7046 10% 20%);box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.pitch>svg{position:absolute;inset:0;width:100%;height:100%}
+.pl{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;padding:4px;cursor:pointer;color:#fff;font:600 12.5px/1.15 Inter,sans-serif;text-align:center;width:96px;border-radius:10px}
+.pl svg{width:42px;height:42px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35));transition:transform .15s}
+.pl .nm{text-shadow:0 1px 2px rgba(0,0,0,.6);max-width:92px}
+.pl:hover svg{transform:translateY(-2px) scale(1.06)}
+.pl[aria-pressed=true] svg{transform:scale(1.14)}
+.pl[aria-pressed=true] .shirt{stroke:#f2b630;stroke-width:2.5}
+.pl[aria-pressed=true] .nm{color:#ffe08a}
+@media(max-width:420px){.pl{width:78px;font-size:11px}.pl svg{width:36px;height:36px}}
+.report{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px;min-height:100%}
+.report .pos{font-size:13.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--green)}
+.report h3{font-size:24px;margin:6px 0 8px}
+.report .role{font-style:italic;color:var(--mute)}
+.report h4{font:700 14px Inter,sans-serif;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.report ul{margin:0;padding-left:18px}
+.report li{margin-bottom:6px;font-size:15.5px}
+.kit{display:flex;flex-wrap:wrap;gap:6px}
+.kit span{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:var(--alt)}
+.apps{display:flex;flex-wrap:wrap;gap:6px}
+.bench{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 0}
+.bench b{font-size:14px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;margin-right:4px}
+.bench button{min-height:40px;padding:0 14px;border-radius:999px;border:1px dashed var(--green);background:transparent;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.bench button[aria-pressed=true]{border-style:solid;background:light-dark(#e3efe6,#1b3326)}
+.toolkit-h{font-size:20px;margin:36px 0 14px}
+.admire{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px 22px;margin-bottom:22px;max-width:900px}
+.admire b{display:block;font:800 18px "Plus Jakarta Sans",sans-serif;margin-bottom:8px}
+.admire p{color:var(--mute);font-size:15.5px}
+.admire p:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -161,7 +226,7 @@ footer a{color:#cfe0d5}
   <div class="wrap">
     <a class="me" href="#top">Jerry Elorm Akresi</a>
     <div class="links">
-      <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#collaborators">Collaborators</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#research">Research</a><a href="#how">How it works</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#collaborators">Collaborators</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
     </div>
   </div>
 </nav>
@@ -247,7 +312,7 @@ footer a{color:#cfe0d5}
           <text x="196" y="506" fill="#cfe3d7">Bacterial cell surface</text>
         </g>
       </svg>
-      <figcaption>Schematic of a mucinolysome, the extracellular multi-enzyme complex described in our <i>Gut Microbes</i> paper (2026).</figcaption>
+      <figcaption>Schematic of a mucinolysome, the extracellular multi-enzyme complex described in our <i>Gut Microbes</i> paper (2026). <a href="#how" style="color:var(--gold);font-weight:600">Watch how it works ↓</a></figcaption>
     </figure>
   </div>
 </header>
@@ -313,6 +378,68 @@ footer a{color:#cfe0d5}
         <p>Contributor to the dbCAN family of carbohydrate-active enzyme resources: dbCAN-seq (<i>Nucleic Acids Research</i>, 2023) and dbCAN-HGM (<i>Nucleic Acids Research</i>, 2026), which catalogues 121,883 CAZyme gene clusters across 6,031 gut bacterial genomes from diverse human populations.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="band mech" id="how">
+  <div class="wrap">
+    <h2>How a mucinolysome works</h2>
+    <p class="lead">The gut is lined with mucin, a protein coated in dense chains of sugars. Taking it apart needs many different enzymes. <i>Limousia</i> bacteria organise theirs into a single machine on the cell surface. This is the model from our paper, in six steps.</p>
+    <figure class="mech-fig">
+      <div class="mech-stage">
+        <svg id="mech" viewBox="0 0 900 480" role="img" aria-labelledby="mechT">
+          <title id="mechT">Animation: scaffold proteins anchored to a bacterial cell wall collect mucin-degrading enzymes, which strip the sugar chains from a mucin molecule and pass the sugars to the cell</title>
+          <defs>
+            <linearGradient id="mWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6b4f"/><stop offset="1" stop-color="#173a2b"/></linearGradient>
+            <linearGradient id="mEnz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf6ef"/><stop offset="1" stop-color="#a9cdb9"/></linearGradient>
+            <linearGradient id="mCoh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f3ec"/><stop offset="1" stop-color="#9dbcab"/></linearGradient>
+            <radialGradient id="mGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2b630" stop-opacity=".75"/><stop offset="1" stop-color="#f2b630" stop-opacity="0"/></radialGradient>
+            <g id="s-core"><rect x="-8" y="-8" width="16" height="16" fill="#f5d33d" stroke="#14201a" stroke-width="1.2"/></g>
+            <g id="s-gal"><circle r="8.5" fill="#f5d33d" stroke="#14201a" stroke-width="1.2"/></g>
+            <g id="s-glc"><rect x="-8" y="-8" width="16" height="16" fill="#3f8ee0" stroke="#14201a" stroke-width="1.2"/></g>
+            <g id="s-fuc"><path d="M0-9 9 7H-9Z" fill="#e2453c" stroke="#14201a" stroke-width="1.2"/></g>
+            <g id="s-sia"><path d="M0-10 10 0 0 10-10 0Z" fill="#9b59c9" stroke="#14201a" stroke-width="1.2"/></g>
+          </defs>
+
+          <!-- cell -->
+                    <rect x="0" y="410" width="900" height="70" fill="url(#mWall)"/>
+          <path d="M0 410 H900" stroke="#7fc8a0" stroke-width="3" opacity=".85"/>
+          <path d="M0 422 H900 M0 436 H900 M0 450 H900" stroke="#7fc8a0" stroke-width="1" stroke-dasharray="10 8" opacity=".25"/>
+          <ellipse id="mCell" cx="450" cy="470" rx="520" ry="110" fill="url(#mGlow)" opacity="0"/>
+          <text class="lbl" x="20" y="462">Bacterial cell wall</text>
+
+          <g id="mAnchors"></g>
+          <g id="mScaf"></g>
+          <g id="mEnzymes"></g>
+
+          <g class="fade" id="lab-anc"><text class="lbl s" x="246" y="396">anchor</text><text class="lbl s" x="606" y="396">anchor</text></g>
+          <g class="fade" id="lab-sca"><text class="lbl s" x="58" y="346">scaffoldin with cohesins</text></g>
+          <g class="fade" id="lab-enz"><text class="lbl s" x="60" y="212">enzymes with dockerins</text></g>
+
+          <g class="mucin" id="mMucin">
+            <path d="M-10 58 C110 44 220 72 340 58 S560 42 680 60 S840 70 910 56" fill="none" stroke="#efe7cf" stroke-width="9" stroke-linecap="round"/>
+            <text class="lbl" x="20" y="34">Mucin</text>
+            <g id="mChains"></g>
+          </g>
+        </svg>
+      </div>
+      <div class="mech-ui">
+        <div class="mech-cap" aria-live="polite"><b id="mcT">Press play</b><p id="mcP">Watch the complex assemble and go to work.</p></div>
+        <div class="mech-ctl">
+          <button class="btn" type="button" id="mPlay">Play</button>
+          <button class="btn" type="button" id="mReplay">Replay</button>
+        </div>
+      </div>
+      <ol class="mech-steps" id="mSteps"></ol>
+      <div class="legend" aria-label="Key">
+        <span><svg viewBox="-12 -12 24 24"><use href="#s-sia"/></svg>Sialic acid · sialidase (GH33)</span>
+        <span><svg viewBox="-12 -12 24 24"><use href="#s-fuc"/></svg>Fucose · fucosidases (GH29, GH95)</span>
+        <span><svg viewBox="-12 -12 24 24"><use href="#s-gal"/></svg>Galactose · galactosidases (GH2, GH43)</span>
+        <span><svg viewBox="-12 -12 24 24"><use href="#s-glc"/></svg>GlcNAc · GH20, GH84, GH89</span>
+        <span><svg viewBox="-12 -12 24 24"><use href="#s-core"/></svg>GalNAc core · GH101</span>
+      </div>
+      <figcaption>A simplified illustration of the model in Akresi <i>et al.</i>, <a href="https://doi.org/10.1080/19490976.2026.2645267"><i>Gut Microbes</i> (2026)</a>, Fig. 4C. Assembly was predicted with AlphaFold3. The number and placement of enzymes are illustrative and not to scale. Each enzyme shows the sugar it removes; sugars use the standard SNFG symbols.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -401,8 +528,22 @@ footer a{color:#cfe0d5}
 
 <section class="band alt" id="skills">
   <div class="wrap">
-    <h2>Skills and tools</h2>
-    <p class="lead">Tools I have used in published or ongoing work.</p>
+    <h2>Skills: my starting XI</h2>
+    <p class="lead">Eleven skills my research runs on, set up in a 4-2-3-1. Pick a shirt for the scouting report: the skill's job on the team, and the work where it has played. The full toolkit is listed below.</p>
+    <div class="xi">
+      <div class="pitch" id="pitch" role="group" aria-label="Skills formation, 4-2-3-1">
+        <svg viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2">
+          <rect x="12" y="12" width="376" height="476" rx="4"/>
+          <path d="M12 250H388"/><circle cx="200" cy="250" r="46"/><circle cx="200" cy="250" r="3" fill="rgba(255,255,255,.55)"/>
+          <rect x="100" y="12" width="200" height="70"/><rect x="155" y="12" width="90" height="26"/>
+          <rect x="100" y="418" width="200" height="70"/><rect x="155" y="462" width="90" height="26"/>
+        </svg>
+      </div>
+      <div class="report" id="report" aria-live="polite"></div>
+    </div>
+    <div class="bench" id="bench"><b>Bench</b></div>
+
+    <h3 class="toolkit-h">Full toolkit</h3>
     <div class="skills">
       <div><h3>Programming</h3><p>Python, R, Bash</p></div>
       <div><h3>Computing</h3><p>Linux/Unix, HPC with SLURM (job arrays), Apptainer containers, Git/GitHub, RStudio</p></div>
@@ -417,6 +558,7 @@ footer a{color:#cfe0d5}
   </div>
 </section>
 
+
 <section class="band" id="experience">
   <div class="wrap two">
     <div>
@@ -424,7 +566,7 @@ footer a{color:#cfe0d5}
       <ul class="tl">
         <li><time>2021 – now</time><div><b>Graduate Research Assistant</b><span>Yin Lab, Food Science and Technology, University of Nebraska–Lincoln</span></div></li>
         <li><time>2021 – now</time><div><b>Trainee</b><span>Nebraska Food for Health Center, University of Nebraska–Lincoln</span></div></li>
-        <li><time>2019 – 2021</time><div><b>Procurement Officer</b><span>Food and Drugs Authority, Ghana: tenders, contracts and supplier negotiation for laboratory chemicals and equipment</span></div></li>
+        <li><time>2019 – 2021</time><div><b>Procurement Officer (national service)</b><span>Food and Drugs Authority, Ghana: tenders, contracts and supplier negotiation for laboratory chemicals and equipment</span></div></li>
         <li><time>2018</time><div><b>Laboratory Services Intern</b><span>Nyakoa Clinic, Ghana: clinical sample testing</span></div></li>
       </ul>
       <h2 style="margin-top:32px">Education</h2>
@@ -458,6 +600,11 @@ footer a{color:#cfe0d5}
   <div class="wrap">
     <h2>Outside the lab</h2>
     <p class="lead">A few things about me beyond the research.</p>
+    <div class="admire">
+      <b>What I take from the athletes I admire</b>
+      <p>My favourite athletes are Kevin Durant and Aaron Rodgers. Both are champions, and both came back from a torn Achilles tendon, one of the hardest injuries in sport, to start again at the highest level. What I admire most is the part nobody sees: the years of unglamorous work on the details.</p>
+      <p>I try to bring that to my own work. After my biochemistry degree, my mandatory national service placed me in procurement at Ghana's Food and Drugs Authority. My science background helped with the laboratory chemicals and equipment, and I learned to buy everything else a large organisation runs on. It took me well outside my comfort zone, and I treated it as a chance to test myself. I then returned to science, trained in bioinformatics, published a first-author discovery and have kept a 4.0 GPA through my PhD. I am still adding skills, which is why I am building a machine-learning portfolio alongside my research.</p>
+    </div>
     <div class="outside">
       <div><b>On the court and pitch</b><span>I play soccer and basketball.</span></div>
       <div><b>In the stands</b><span>Green Bay Packers, Boston Celtics and Chelsea.</span></div>
@@ -538,6 +685,246 @@ footer a{color:#cfe0d5}
   });
   document.getElementById('yr').textContent=new Date().getFullYear();
 }
+</script>
+<script>
+// ---- Mucinolysome animation ----
+{
+  const svg=document.getElementById('mech');
+  if(svg){
+  const NS='http://www.w3.org/2000/svg';
+  const el=(tag,attrs,parent)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);parent&&parent.appendChild(e);return e};
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const col={sia:'#9b59c9',fuc:'#e2453c',gal:'#f5d33d',glc:'#3f8ee0',core:'#f5d33d'};
+
+  // geometry
+  const anchors=[{x:230,top:336},{x:590,top:336},{x:800,top:290}];
+  const scafs=[{x1:60,x2:400,cx:230,coh:[90,160,230,300,370]},{x1:490,x2:690,cx:590,coh:[520,590,660]}];
+  const enzT=[['sia','fuc','gal','glc','sia'],['fuc','gal','glc'],['core']];
+  const ENZ_Y=248;
+
+  // anchors
+  const gA=document.getElementById('mAnchors'), anc=[];
+  anchors.forEach(a=>{
+    const g=el('g',{class:'anc'},gA);
+    el('rect',{x:a.x-6,y:a.top+22,width:12,height:412-a.top-22,rx:4,fill:'#cfe3d7',stroke:'#14201a','stroke-width':1.2},g);
+    el('circle',{cx:a.x,cy:414,r:6,fill:'#f2b630',stroke:'#14201a','stroke-width':1.2},g);
+    el('rect',{x:a.x-18,y:a.top,width:36,height:24,rx:8,fill:'url(#mCoh)',stroke:'#14201a','stroke-width':1.2},g);
+    anc.push(g);
+  });
+  // scaffoldins
+  const gS=document.getElementById('mScaf'), sca=[];
+  scafs.forEach(s=>{
+    const g=el('g',{class:'sca'},gS);
+    el('rect',{x:s.cx-8,y:316,width:16,height:22,rx:4,fill:'#f2b630',stroke:'#14201a','stroke-width':1.2},g); // dockerin
+    el('rect',{x:s.x1,y:304,width:s.x2-s.x1,height:14,rx:7,fill:'#cfe3d7',stroke:'#14201a','stroke-width':1.2},g);
+    s.coh.forEach(x=>el('rect',{x:x-18,y:290,width:36,height:24,rx:8,fill:'url(#mCoh)',stroke:'#14201a','stroke-width':1.2},g));
+    sca.push(g);
+  });
+  // enzymes
+  const gE=document.getElementById('mEnzymes'), enz=[];
+  const slots=[];
+  scafs.forEach((s,i)=>s.coh.forEach((x,j)=>slots.push({x,t:enzT[i][j]})));
+  slots.push({x:800,t:'core'});
+  slots.forEach(sl=>{
+    const g=el('g',{class:'enz'},gE);
+    el('ellipse',{cx:sl.x+3,cy:ENZ_Y+30,rx:22,ry:4,fill:'#0d2219',opacity:.35},g);
+    el('rect',{x:sl.x-7,y:272,width:14,height:20,rx:4,fill:'#f2b630',stroke:'#14201a','stroke-width':1.2},g);
+    el('ellipse',{cx:sl.x,cy:ENZ_Y,rx:28,ry:24,fill:'url(#mEnz)',stroke:col[sl.t],'stroke-width':3.5},g);
+    const u=el('use',{href:'#s-'+sl.t,x:sl.x,y:ENZ_Y},g);
+    const ring=el('circle',{cx:sl.x,cy:ENZ_Y,r:30,fill:'none',stroke:col[sl.t],'stroke-width':4,opacity:0},g);
+    enz.push({g,ring,...sl});
+  });
+  // mucin chains (core -> tip)
+  const chains=[['core','gal','sia'],['core','gal','glc','gal','fuc'],['core','glc','gal','sia'],['core','gal','fuc'],['core','gal','glc','fuc'],['core','gal','sia'],['core','glc','gal','fuc']];
+  const cx=[110,225,340,455,570,685,800];
+  const gC=document.getElementById('mChains'), sugars=[];
+  const bbY=x=>58+Math.sin(x/140)*5;
+  chains.forEach((ch,i)=>{
+    const x=cx[i]; let prevY=bbY(x);
+    const list=[];
+    ch.forEach((t,j)=>{
+      const y=84+j*24;
+      const ln=el('line',{x1:x,y1:prevY,x2:x,y2:y,stroke:'#efe7cf','stroke-width':2.5},gC);
+      list.push({t,x,y,ln}); prevY=y;
+    });
+    list.forEach(s=>{s.u=el('use',{href:'#s-'+s.t,x:s.x,y:s.y,class:'sug'},gC)});
+    sugars.push(list);
+  });
+  const mucin=document.getElementById('mMucin'), cell=document.getElementById('mCell');
+  const lab={anc:document.getElementById('lab-anc'),sca:document.getElementById('lab-sca'),enz:document.getElementById('lab-enz')};
+
+  const fadeIn=(e,delay=0,dur=500)=>e.animate([{opacity:0},{opacity:1}],{duration:dur,delay,fill:'both'});
+  const steps=[
+    {t:'Anchor',h:'1 · Anchor',p:'An anchor scaffoldin is fixed to the bacterial cell wall. In strain ET540 a sortase signal links it to the wall covalently.',
+     run(){const a=[];anc.forEach((g,i)=>a.push(g.animate([{opacity:0,transform:'translateY(60px)'},{opacity:1,transform:'none'}],{duration:900,delay:i*180,easing:'cubic-bezier(.2,.8,.2,1)',fill:'both'})));a.push(fadeIn(lab.anc,700));return a}},
+    {t:'Assemble',h:'2 · Assemble',p:'Larger scaffoldins dock onto the anchors. Each carries a row of cohesin modules, plus a dockerin at one end that clicks into a cohesin like a plug into a socket.',
+     run(){const a=[];sca.forEach((g,i)=>a.push(g.animate([{opacity:0,transform:'translateY(-90px)'},{opacity:1,transform:'translateY(6px)',offset:.8},{opacity:1,transform:'none'}],{duration:1100,delay:i*350,easing:'ease-out',fill:'both'})));a.push(fadeIn(lab.sca,900));return a}},
+    {t:'Load',h:'3 · Load',p:'Enzymes plug in. Each mucin-degrading enzyme carries its own dockerin, so it snaps into a free cohesin. The complex can hold up to 24 enzymes.',
+     run(){const a=[];enz.forEach((e,i)=>a.push(e.g.animate([{opacity:0,transform:'translateY(-110px)'},{opacity:1,transform:'translateY(5px)',offset:.8},{opacity:1,transform:'none'}],{duration:800,delay:i*170,easing:'ease-out',fill:'both'})));a.push(fadeIn(lab.enz,1200));return a}},
+    {t:'Mucin',h:'4 · Mucin arrives',p:'Mucin is a protein backbone densely coated with sugar chains, many of them capped with sialic acid or fucose. No single enzyme can take it apart.',
+     run(){return [mucin.animate([{opacity:0,transform:'translateY(-200px)'},{opacity:1,transform:'none'}],{duration:1400,easing:'cubic-bezier(.2,.8,.2,1)',fill:'both'}),
+       lab.enz.animate([{opacity:1},{opacity:0}],{duration:400,fill:'both'})]}},
+    {t:'Trim',h:'5 · Trim',p:'Each enzyme removes one kind of sugar. Working from the tips inward, sialidases and fucosidases take off the caps first; then galactosidases and GlcNAc-cutting enzymes strip the chains down to the core.',
+     run(){
+       const a=[]; const rounds=[];
+       sugars.forEach((list,ci)=>{const nc=list.slice(1).reverse();nc.forEach((s,r)=>{(rounds[r]=rounds[r]||[]).push(s)})});
+       rounds.push(sugars.map(l=>l[0]));
+       const GAP=1150, STAG=90, DUR=1500;
+       rounds.forEach((rs,r)=>rs.forEach((s,k)=>{
+         const cand=enz.filter(e=>e.t===s.t); const e=cand.reduce((b,c)=>Math.abs(c.x-s.x)<Math.abs(b.x-s.x)?c:b);
+         const d=r*GAP+k*STAG, jx=(k%3-1)*10;
+         a.push(s.ln.animate([{opacity:1},{opacity:0}],{duration:250,delay:d,fill:'both'}));
+         a.push(s.u.animate([{transform:'none',opacity:1},{transform:`translate(${e.x-s.x}px,${ENZ_Y-s.y}px) scale(1.15)`,opacity:1,offset:.42,easing:'ease-in'},{transform:`translate(${e.x-s.x}px,${ENZ_Y-s.y}px)`,opacity:1,offset:.52},{transform:`translate(${e.x-s.x+jx}px,${450-s.y}px) scale(.7)`,opacity:0}],{duration:DUR,delay:d,easing:'ease-out',fill:'both'}));
+         a.push(e.ring.animate([{opacity:0,transform:'scale(.9)'},{opacity:.95,transform:'scale(1.12)'},{opacity:0,transform:'scale(1.3)'}],{duration:520,delay:d+DUR*.4,fill:'none'}));
+       }));
+       return a}},
+    {t:'Feed',h:'6 · Feed',p:'The released sugars feed the bacterium. In the lab, strain ET540 grew on mucin as its only carbon source and switched on most of its mucinolysome genes.',
+     run(){return [cell.animate([{opacity:0},{opacity:1,offset:.4},{opacity:.55}],{duration:2200,fill:'both'}),
+       mucin.animate([{opacity:1},{opacity:.45}],{duration:1500,delay:300,fill:'both'})]}}
+  ];
+  // ring transform origin
+  enz.forEach(e=>{e.ring.style.transformBox='fill-box';e.ring.style.transformOrigin='center'});
+
+  // UI
+  const ol=document.getElementById('mSteps'), btnPlay=document.getElementById('mPlay'), btnRe=document.getElementById('mReplay');
+  const T=document.getElementById('mcT'), P=document.getElementById('mcP');
+  const sb=steps.map((s,i)=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.innerHTML=`${s.t}<span>Step ${i+1}</span><i></i>`;b.addEventListener('click',()=>go(i,!reduce));li.append(b);ol.append(li);return b});
+  let cur=-1, anims=[], timer=null, playing=false, auto=true;
+  const HOLD=[2600,3200,3800,3400,0,3600];
+  function clear(){svg.getAnimations({subtree:true}).forEach(a=>a.cancel());timer&&timer.cancel();timer=null}
+  function setUI(i){
+    sb.forEach((b,j)=>{b.toggleAttribute('aria-current',false);b.removeAttribute('aria-current');b.classList.toggle('done',j<i);b.querySelector('i').style.width=j<i?'100%':'0'});
+    if(i>=0){sb[i].setAttribute('aria-current','step');T.textContent=steps[i].h;P.textContent=steps[i].p}
+  }
+  function go(i,play){
+    clear(); cur=i;
+    for(let j=0;j<i;j++) steps[j].run().forEach(a=>a.finish());
+    anims=steps[i].run();
+    setUI(i);
+    const end=Math.max(...anims.map(a=>{const t=a.effect.getComputedTiming();return t.endTime}));
+    const bar=sb[i].querySelector('i');
+    timer=bar.animate([{width:'0%'},{width:'100%'}],{duration:end+HOLD[i],fill:'forwards'});
+    if(!play){anims.forEach(a=>a.finish());timer.finish();playing=false;btnPlay.textContent='Play';return}
+    playing=true;btnPlay.textContent='Pause';
+    timer.onfinish=()=>{ if(cur<steps.length-1&&auto) go(cur+1,true); else {playing=false;btnPlay.textContent='Play'} };
+  }
+  btnPlay.addEventListener('click',()=>{
+    if(cur<0||(!playing&&cur===steps.length-1&&timer&&timer.playState==='finished')){auto=true;go(0,!reduce);return}
+    if(playing){svg.getAnimations({subtree:true}).forEach(a=>a.pause());timer&&timer.pause();playing=false;btnPlay.textContent='Play'}
+    else{auto=true;svg.getAnimations({subtree:true}).forEach(a=>a.playState==='paused'&&a.play());if(timer&&timer.playState==='paused')timer.play();else if(cur<steps.length-1){go(cur+1,true);return}playing=true;btnPlay.textContent='Pause'}
+  });
+  btnRe.addEventListener('click',()=>{auto=true;go(0,!reduce)});
+  if(reduce){go(steps.length-1,false)}
+  else{
+    const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)&&cur<0){io.disconnect();go(0,true)}},{threshold:.45});
+    io.observe(svg);
+  }
+  }
+}
+
+// ---- Starting XI ----
+{
+  const pitch=document.getElementById('pitch');
+  if(pitch){
+  const P={lim:'<i>Limousia</i> paper',cur:'Current project',cann:'Cann lab, UIUC',auch:'Auchtung lab, UNL',farm:'Animal–human genomes',dbcan:'dbCAN resources',ml:'ML portfolio',all:'Every project',yin:'Yin Lab'};
+  const XI=[
+    {k:'gk',n:1,pos:'Goalkeeper · No. 1 · Captain',x:50,y:91,nm:'Validation',name:'Validation and benchmarking',
+     role:'Last line of defence against false positives, and captain, because every other position depends on it.',
+     rec:['Benchmarked AlphaFold3 on experimentally confirmed cohesin–dockerin pairs before trusting it on the mucinolysome.',
+          'Set detection thresholds stricter than published standards (at least 50% genome breadth and 1× depth) and validated them against a complete isolate genome.',
+          'In machine learning, ran a deliberate leakage test: selecting genes before splitting doubled macro-F1 on shuffled labels, so all selection stays inside the training folds.'],
+     kit:['Benchmarks on known cases','Decision criteria fixed in advance','Cross-validation'],apps:['lim','cur','ml']},
+    {k:'rb',n:2,pos:'Right back · No. 2',x:86,y:70,nm:'Read mapping',name:'Metagenomic read mapping',
+     role:'Gets up and down the whole pitch, from raw reads to how common an organism really is.',
+     rec:['Mapped 2,897 human and animal metagenomes to measure the prevalence and abundance of mucinolysome-encoding Limousia.',
+          'Read mapping against inflammatory bowel disease datasets for a University of Nebraska Collaboration Initiative project.'],
+     kit:['Bowtie2','BWA','minimap2','SAMtools','CoverM','inStrain','Kraken2'],apps:['lim','auch']},
+    {k:'cb1',n:4,pos:'Centre back · No. 4',x:63,y:75,nm:'HPC · SLURM',name:'High-performance computing',
+     role:'Commanding at the back and built for volume: handles the workload that would overwhelm a laptop.',
+     rec:['Screened 1,013,565 metagenome-assembled genomes for cohesin and dockerin modules.',
+          'Runs genome mining, read mapping and structure prediction as SLURM job arrays.'],
+     kit:['Linux HPC cluster','SLURM job arrays'],apps:['lim','cur']},
+    {k:'cb2',n:5,pos:'Centre back · No. 5',x:37,y:75,nm:'Containers · Git',name:'Reproducibility: containers and version control',
+     role:'The organiser. Keeps the line in shape so every run can be repeated.',
+     rec:['Runs tools in Apptainer containers on HPC so environments can be reproduced.',
+          'Code for the Limousia paper and the machine-learning portfolio is public on GitHub.'],
+     kit:['Apptainer','Git','GitHub'],apps:['lim','cur','ml']},
+    {k:'lb',n:3,pos:'Left back · No. 3',x:14,y:70,nm:'Linux · Bash',name:'Linux and Bash',
+     role:'Never misses a game. Every pipeline starts here.',
+     rec:['Day-to-day work on Linux/Unix: Bash scripts that chain tools, handle large sequence files and launch jobs.'],
+     kit:['Bash','Linux/Unix','SeqKit','Seqtk','BBTools'],apps:['all']},
+    {k:'dm1',n:6,pos:'Defensive midfield · No. 6',x:35,y:53,nm:'Python',name:'Python',
+     role:'The holding midfielder who links defence to attack. Most of the build-up play goes through here.',
+     rec:['Writes the scripts and pipelines that connect the tools in my genomics work.',
+          'Built the TCGA breast cancer subtype classifier: leakage-safe pipelines with nested cross-validation.'],
+     kit:['Python','pyHMMER','scikit-learn','XGBoost'],apps:['lim','cur','ml']},
+    {k:'dm2',n:8,pos:'Central midfield · No. 8',x:65,y:53,nm:'RNA-seq · R',name:'Transcriptomics and R',
+     role:'Box-to-box: does the statistical running that turns counts into conclusions.',
+     rec:['Ran the RNA-seq differential expression analysis (DESeq2) showing that ET540 switches on most mucinolysome genes when it grows on mucin.'],
+     kit:['R','DESeq2','HISAT2','featureCounts','Trimmomatic','clusterProfiler'],apps:['lim']},
+    {k:'lw',n:11,pos:'Left wing · No. 11',x:16,y:31,nm:'Phylogenetics',name:'Comparative genomics and phylogenetics',
+     role:'Works the flank and creates chances by comparison.',
+     rec:['Built the phylogeny that guided which fiber-sensing protein candidates the Cann lab tested experimentally.',
+          'Comparative genomics of Clostridium perfringens genomes to find candidate mucin-binding adherence factors.',
+          'Assigned all 65 mucinolysome-encoding genomes to a newly defined genus, Limousia, with GTDB-Tk.'],
+     kit:['MAFFT','IQ-TREE','FastTree','iTOL','GTDB-Tk','FastANI','Panaroo'],apps:['cann','auch','lim']},
+    {k:'am',n:10,pos:'Attacking midfield · No. 10',x:50,y:33,nm:'Protein structure',name:'Protein structure prediction',
+     role:'The playmaker. Sees how the pieces fit together before anyone else does.',
+     rec:['Predicted the cohesin–dockerin interactions that model how the mucinolysome assembles.',
+          'Runs protein structure prediction at scale on HPC for my current project.'],
+     kit:['AlphaFold3','ESMFold','Foldseek','FoldDock'],apps:['lim','cur']},
+    {k:'rw',n:7,pos:'Right wing · No. 7',x:84,y:31,nm:'CAZyme annotation',name:'Enzyme annotation',
+     role:'Direct and reliable: tells you what each enzyme is and what it is likely to cut.',
+     rec:['Annotated carbohydrate-active enzymes with dbCAN3 to find the mucin-degrading enzymes in each candidate genome.',
+          'Co-author on two Nucleic Acids Research papers on the dbCAN resources and on the dbCAN annotation protocol preprint.'],
+     kit:['dbCAN3','HMMER','DIAMOND','MMseqs2','InterProScan','Pfam'],apps:['lim','dbcan','cur']},
+    {k:'st',n:9,pos:'Striker · No. 9',x:50,y:11,nm:'Genome mining',name:'Large-scale genome mining',
+     role:'The finisher: turns a million genomes into one discovery.',
+     rec:['Profile-HMM searches across more than a million genomes found mucinolysomes in 63 metagenome-assembled genomes and 2 isolate genomes.',
+          'The result: a first-author paper in Gut Microbes (2026), confirmed in the lab when strain ET540 grew on mucin.',
+          'Built the identification pipeline for bacterial genomes shared between farm animals and humans.'],
+     kit:['HMMER','pyHMMER','Pfam','BLAST','CheckM2'],apps:['lim','farm','cur']}
+  ];
+  const BENCH=[
+    {k:'ml',pos:'Bench · super-sub',nm:'Machine learning',name:'Machine learning',
+     role:'Coming off the bench and earning more minutes every month.',
+     rec:['Breast cancer subtype classification on 821 TCGA tumours: XGBoost reached 0.910 macro-F1 on held-out tumours.',
+          'An L1 model kept 321 genes and recovered 24 of the 50 PAM50 genes.',
+          'Next in the series: deep learning, LLM applications and MLOps.'],
+     kit:['scikit-learn','XGBoost','Nested cross-validation','Regularisation'],apps:['ml']},
+    {k:'pcr',pos:'Bench · specialist',nm:'Primer design',name:'PCR primer design',
+     role:'The specialist you bring on for one job, done precisely.',
+     rec:['Designed PCR primers to screen human intestinal biopsies for mucinolysome genes.'],
+     kit:['EMBOSS','in silico PCR'],apps:['auch']},
+    {k:'coach',pos:'Bench · player-coach',nm:'Teaching',name:'Teaching and mentoring',
+     role:'Makes the players around him better.',
+     rec:['Trained other PhD students in my comparative-genomics workflows.',
+          'Mentored an undergraduate with no bioinformatics background who now applies these methods in her own PhD research.'],
+     kit:['Workflow training','One-to-one mentoring'],apps:['yin','auch']}
+  ];
+  const shirt=(n,gk)=>`<svg viewBox="0 0 44 44" aria-hidden="true"><path class="shirt" d="M15 4 9 6.5 2 13l5 7 4-3v23h22V17l4 3 5-7-7-6.5L29 4q-7 6-14 0Z" fill="${gk?'#f2b630':'#034694'}" stroke="${gk?'#7a5806':'#e8eef8'}" stroke-width="1.4" stroke-linejoin="round"/><text x="22" y="31" text-anchor="middle" font-family="Plus Jakarta Sans,Inter,sans-serif" font-weight="800" font-size="13" fill="${gk?'#1b2a20':'#fff'}">${n}</text></svg>`;
+  const rep=document.getElementById('report'), bench=document.getElementById('bench');
+  const btns=[];
+  const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const ital=s=>esc(s).replace(/Limousia/g,'<i>Limousia</i>').replace(/Clostridium perfringens/g,'<i>Clostridium perfringens</i>').replace(/Gut Microbes/g,'<i>Gut Microbes</i>').replace(/Nucleic Acids Research/g,'<i>Nucleic Acids Research</i>');
+  function show(p){
+    btns.forEach(([b,q])=>b.setAttribute('aria-pressed',q===p));
+    rep.innerHTML=`<div class="pos">${p.pos}</div><h3>${p.name}</h3><p class="role">${p.role}</p>
+      <h4>Match record</h4><ul>${p.rec.map(r=>`<li>${ital(r)}</li>`).join('')}</ul>
+      <h4>Kit</h4><div class="kit">${p.kit.map(k=>`<span>${esc(k)}</span>`).join('')}</div>
+      <h4>Played in</h4><div class="apps">${p.apps.map(a=>`<span class="tag">${P[a]}</span>`).join('')}</div>`;
+  }
+  XI.forEach(p=>{
+    const b=document.createElement('button');b.type='button';b.className='pl';b.style.left=p.x+'%';b.style.top=p.y+'%';
+    b.innerHTML=shirt(p.n,p.k==='gk')+`<span class="nm">${p.nm}</span>`;
+    b.setAttribute('aria-label',`${p.pos}: ${p.name}`);
+    b.addEventListener('click',()=>show(p));pitch.append(b);btns.push([b,p]);
+  });
+  BENCH.forEach(p=>{const b=document.createElement('button');b.type='button';b.textContent=p.nm;b.addEventListener('click',()=>show(p));bench.append(b);btns.push([b,p])});
+  show(XI[XI.length-1]);
+  }
+}
+
 </script>
 </body>
 </html>
