@@ -157,7 +157,7 @@ footer a{color:#cfe0d5}
 /* mechanism animation */
 .mech{background:radial-gradient(110% 80% at 20% 30%,var(--hero2),var(--hero) 65%);color:var(--cream)}
 .mech h2{color:#fff}
-.mech .lead{color:#cfe0d5}
+.mech .lead{color:#cfe0d5;max-width:none}
 .mech-fig{margin:0}
 .mech-stage{position:relative;border:1px solid #2f5e47;border-radius:16px;background:linear-gradient(#173a2b,#123124);overflow:hidden}
 .mech-stage svg{display:block;width:100%;height:auto}
@@ -188,9 +188,9 @@ footer a{color:#cfe0d5}
 /* starting XI */
 .xi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;margin-bottom:28px}
 @media(max-width:860px){.xi{grid-template-columns:minmax(0,1fr)}}
-.pitch{position:relative;aspect-ratio:4/5;max-width:520px;width:100%;border-radius:16px;overflow:hidden;
+.field{position:relative;aspect-ratio:4/5;max-width:520px;width:100%;border-radius:16px;overflow:hidden;
   background:repeating-linear-gradient(180deg,#2e7a4c 0 10%,#2a7046 10% 20%);box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
-.pitch>svg{position:absolute;inset:0;width:100%;height:100%}
+.field>svg{position:absolute;inset:0;width:100%;height:100%}
 .pl{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;padding:4px;cursor:pointer;color:#fff;font:600 12.5px/1.15 Inter,sans-serif;text-align:center;width:96px;border-radius:10px}
 .pl svg{width:42px;height:42px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35));transition:transform .15s}
 .pl .nm{text-shadow:0 1px 2px rgba(0,0,0,.6);max-width:92px}
@@ -531,7 +531,7 @@ footer a{color:#cfe0d5}
     <h2>Skills: my starting XI</h2>
     <p class="lead">Eleven skills my research runs on, set up in a 4-2-3-1. Pick a shirt for the scouting report: the skill's job on the team, and the work where it has played. The full toolkit is listed below.</p>
     <div class="xi">
-      <div class="pitch" id="pitch" role="group" aria-label="Skills formation, 4-2-3-1">
+      <div class="field" id="pitch" role="group" aria-label="Skills formation, 4-2-3-1">
         <svg viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2">
           <rect x="12" y="12" width="376" height="476" rx="4"/>
           <path d="M12 250H388"/><circle cx="200" cy="250" r="46"/><circle cx="200" cy="250" r="3" fill="rgba(255,255,255,.55)"/>
@@ -603,7 +603,7 @@ footer a{color:#cfe0d5}
     <div class="admire">
       <b>What I take from the athletes I admire</b>
       <p>My favourite athletes are Kevin Durant and Aaron Rodgers. Both are champions, and both came back from a torn Achilles tendon, one of the hardest injuries in sport, to start again at the highest level. What I admire most is the part nobody sees: the years of unglamorous work on the details.</p>
-      <p>I try to bring that to my own work. After my biochemistry degree, my mandatory national service placed me in procurement at Ghana's Food and Drugs Authority. My science background helped with the laboratory chemicals and equipment, and I learned to buy everything else a large organisation runs on. It took me well outside my comfort zone, and I treated it as a chance to test myself. I then returned to science, trained in bioinformatics, published a first-author discovery and have kept a 4.0 GPA through my PhD. I am still adding skills, which is why I am building a machine-learning portfolio alongside my research.</p>
+      <p>I try to bring that to my own work. After my biochemistry degree, my mandatory national service placed me in procurement at Ghana's Food and Drugs Authority. It took me well outside my comfort zone, and I treated it as a chance to test myself. I then returned to science, trained in bioinformatics, published a first-author discovery and have kept a 4.0 GPA through my PhD. I am still adding skills, which is why I am building a machine-learning portfolio alongside my research.</p>
     </div>
     <div class="outside">
       <div><b>On the court and pitch</b><span>I play soccer and basketball.</span></div>
